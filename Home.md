@@ -1,5 +1,5 @@
 
-# Preface
+## Preface
 1. Link : http://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/
 1. category를 공부해보자고 하는 이유
   1. category는 프로그래머들에게 아이디어의 창고야
@@ -14,8 +14,8 @@
      미래에는 우리 프로그래머들이 빈약한 이론적 바탕 위에 OS, web server, internet infrastructure 같은 것을
      만들었다는 것을 놀라워하게 될꺼야.
 
-# Category: The Essence of Composition
-### Category Theory In Math 
+## Category: The Essence of Composition
+#### Category Theory In Math 
 1. Category 구성요소
   1. Object
   1. Arrow (or Morphism)
@@ -24,7 +24,8 @@
   1. morphism의 composition은 associative하다.
   1. A->B, B->C가 존재하면 A->C도 존재해야 한다.
 
-### Arrows as Functions
+#### Arrows as Functions
+arraow(morphism)를 function이라고 해보자.
 ```
 f :: A -> B 
 g :: B -> C
@@ -37,7 +38,7 @@ h :: A -> C
 수학에서는 g∘f 로 표기한다. (right to left order of composition)  
 
 
-### Properties of Composition
+#### Properties of Composition
 1. Composition is associative
 ```
   h∘(g∘f) = (h∘g)∘f = h∘g∘f
