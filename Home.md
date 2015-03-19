@@ -60,3 +60,8 @@ EAX 레지스터에의 값에 x 메모리의 값을 더하고 같은.. 하지만
 
 Decomposition과 recomposition은 인간이 한 번에 다룰 수 있는 개념의 개수가 한정적이기 때문에 오는 제약이다.  
 인간은 한번에 7개 +- 2개 정도를 한번에 다룰 수 있다고 한다.
+
+
+## Types and Functions
+
+#### Who Needs Types?
